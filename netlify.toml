@@ -1,13 +1,42 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+
+
 [build]
-  command = "vite build"
+
+  command = "unzip -oq source-6b329a1dc0f2f7eedd01b868-2b51d80a69c31fd8.zip -x netlify.toml -d . && pnpm build"
+  
   publish = "dist/client"
+  
+
+
 [build.environment]
+
   NODE_VERSION = "24"
+  
+
+
 [dev]
+
   framework = "#custom"
+  
   command = "npm run dev"
+  
   targetPort = 3000
+  
   port = 8889
+  
+
 
 [functions]
+
   directory = "netlify/functions"
+  
+
+
+
+
+
+
+
+
